@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* navbar-section */
+.navbar {
+    height: 100px;
+    width: 100%;
+    background-color: #568F87;
+    color: white;
+    display: flex;
+      position: sticky;
+      top: 0;
+    z-index: 1;
+}
+
+.logo {
+    width: 40%;
+    line-height: 100px;
+    text-align: center;
+    font-family: cursive;
+}
+
+
+.nav-section {
+    width: 60%;
+
+}
+
+.nav-section ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: centers;
+    list-style-type: none;
+    height: 70px;
+    line-height: 80px;
+    
+}
+ul a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.nav-section ul a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* Hero-section */
+.hero-section {
+    background-color: #f9f9f9;
+    /* light background */
+    padding: 80px 0;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-text p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.hero-buttons .btn {
+    margin-right: 10px;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* Our Services */
+.Service {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.Services {
+    width: 23%;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+.content {
+    text-align: center;
+    flex-wrap: wrap;
+    height: 250px;
+
+}
+
+.content img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.slide1 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+/* section3  part*/
+.section3 {
+
+    width: 100%;
+    background-color: aliceblue;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.section1 {
+    margin-top: 3%;
+    width: 40%;
+    flex: 1 0 50%;
+}
+
+.Inner1 {
+    width: 70%;
+    margin: auto;
+    color: black;
+    margin-top: 30px;
+    
+}
+
+.inner2 {
+    width: 70%;
+    margin: auto;
+}
+
+.inner2 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* form design */
+.form {
+    margin-top: 20px !important;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background: #ddd;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.row1 .field {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input,
+select {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.submit-btn {
+    align-self: center;
+    padding: 10px 25px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+/* footer-section */
+.foot-panel1{
+    background-color: #37475a;
+    color: #fff;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: #fff;
+    height: 100px;
+    display: flex;
+    /*justify-content: center;*/
+    justify-content: space-evenly;
+    align-items: center;
+    line-height: 35px;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color: #fff;
+    border-top: 0.5px solid white;
+    height: 78px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: #fff;
+    height: 80px;
+    font-size: 1rem;
+    text-align: center;
+}
+footer{
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .row .field {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        text-align: start;
+        width: 30%;
+    }
+
+    .nav-section {
+        margin-left: 0px !important;
+        width: 70%;
+    }
+
+    .content {
+        height: 20%;
+        flex-direction: row;
+        flex: 1 0 100%;
+    }
+
+    .Services {
+        width: 50%;
+        margin: auto;
+        border-radius: 0px;
+        flex: 1 0 50%;
+    }
+  .section3 {
+    flex-direction: column;
+    align-items: center;
+  }
+.inner2 img {
+    width: 70%;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.inner2{
+    margin-right: 40px;
+}
+  .section1 {
+    width: 120%;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }                
+    input,
+    select {
+        padding: 0px;
+        font-size: 13px;
+    }
+.submit-btn {
+    align-self: center;
+    padding: 0px;
+    font-size: 13px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: -5px;
+}
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+    /* agar navbar fixed hai */
+}
